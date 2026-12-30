@@ -13,7 +13,7 @@ Without the mod, laundry takes 30 minutes and 5 Stamina and does nothing for you
 [*][b]Works with Small Spaces[/b]: the Slim Washing Machine from Small Spaces gives the same Morale.[/*]
 [*][b]You set the numbers[/b]: change how much Morale you get and how many times a day you can do laundry.[/*]
 [/list]
-Works in English and Chinese.
+Works in English and Chinese. On Mod Manager's Mods screen, the settings show in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's Language setting.
 
 [center][img]https://sldb.core-directive.com/img/mods-banner.jpg[/img]
 [size=4][url=https://www.nexusmods.com/survivallog/mods/73]Get Mod Manager[/url] to set up all your mods in game  |  [url=https://sldb.core-directive.com/en/]Open the Survival Log wiki[/url] for items, recipes and maps[/size][/center]
@@ -62,7 +62,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-LaundryDa
 [*][b]支持 Small Spaces[/b]：Small Spaces 模组里的窄身洗衣机效果相同。[/*]
 [*][b]数值由你定[/b]：可以修改恢复多少心态，以及每天能洗几次。[/*]
 [/list]
-支持英文和中文。
+支持英文和中文。在 Mod Manager 的「模组」界面，设置支持英文、中文、韩文、日文、俄文和法文。韩文、日文、俄文和法文是机器翻译，需要 Exiled's Toolkit 0.47.0 或更高版本。游戏没有法语翻译包，想用法语请在 Toolkit 的「Language」设置中选择。
 
 [url=https://www.nexusmods.com/survivallog/mods/73]获取 Mod Manager[/url]，在游戏里设置所有模组。[url=https://sldb.core-directive.com/zh/]打开 Survival Log 维基[/url]，物品、配方、地图一查就有。
 

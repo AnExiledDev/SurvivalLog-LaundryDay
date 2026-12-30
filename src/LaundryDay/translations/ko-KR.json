@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "language": "ko-KR",
+  "name": "한국어",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "LaundryDay.about.Name": {
+      "en": "Laundry Day",
+      "zh": "洗衣日",
+      "text": "Laundry Day"
+    },
+    "LaundryDay.about.Description": {
+      "en": "Doing laundry gives Morale, once a day. Works with the Washing Machine and the Slim Washing Machine from Small Spaces.",
+      "zh": "洗衣服可以恢复心态，每天一次。适用于洗衣机，以及 Small Spaces 模组里的窄身洗衣机。",
+      "text": "세탁을 하면 하루에 한 번 사기가 오릅니다. 세탁기와 Small Spaces의 슬림 세탁기에서 작동합니다."
+    },
+    "LaundryDay.config.Laundry.Morale": {
+      "en": "How much Morale you get when you finish the laundry. The default is the same as cleaning gives. Set it to 0 to make laundry work like it does without the mod, with no daily limit.",
+      "zh": "洗完衣服后恢复多少心态。默认值和打扫卫生一样。设为 0 时，洗衣服和没装模组时一样，也没有每日次数限制。",
+      "text": "세탁을 마치면 얻는 사기입니다. 기본값은 청소로 얻는 양과 같습니다. 0으로 하면 모드가 없을 때처럼 작동하고 하루 제한도 없습니다."
+    },
+    "LaundryDay.config.Laundry.TimesPerDay": {
+      "en": "How many times a day you can do laundry. All your washing machines share the count, and it resets at midnight. Set it to 0 for no limit. You always have to wait 2 hours between loads.",
+      "zh": "每天可以洗几次衣服。所有洗衣机共用次数，午夜重置。设为 0 则不限次数。两次洗衣之间始终需要间隔 2 小时。",
+      "text": "하루에 세탁할 수 있는 횟수입니다. 모든 세탁기가 횟수를 함께 쓰며 자정에 초기화됩니다. 0이면 제한이 없습니다. 세탁 사이에는 항상 2시간을 기다려야 합니다."
+    }
+  }
+}

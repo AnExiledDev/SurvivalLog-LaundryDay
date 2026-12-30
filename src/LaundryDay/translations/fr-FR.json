@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "language": "fr-FR",
+  "name": "Français",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "LaundryDay.about.Name": {
+      "en": "Laundry Day",
+      "zh": "洗衣日",
+      "text": "Laundry Day"
+    },
+    "LaundryDay.about.Description": {
+      "en": "Doing laundry gives Morale, once a day. Works with the Washing Machine and the Slim Washing Machine from Small Spaces.",
+      "zh": "洗衣服可以恢复心态，每天一次。适用于洗衣机，以及 Small Spaces 模组里的窄身洗衣机。",
+      "text": "Faire la lessive remonte le moral, une fois par jour. Fonctionne avec le lave-linge et le lave-linge étroit de Small Spaces."
+    },
+    "LaundryDay.config.Laundry.Morale": {
+      "en": "How much Morale you get when you finish the laundry. The default is the same as cleaning gives. Set it to 0 to make laundry work like it does without the mod, with no daily limit.",
+      "zh": "洗完衣服后恢复多少心态。默认值和打扫卫生一样。设为 0 时，洗衣服和没装模组时一样，也没有每日次数限制。",
+      "text": "Moral gagné quand vous finissez la lessive. Par défaut, c'est autant que pour le ménage. Avec 0, la lessive fonctionne comme sans le mod, sans limite par jour."
+    },
+    "LaundryDay.config.Laundry.TimesPerDay": {
+      "en": "How many times a day you can do laundry. All your washing machines share the count, and it resets at midnight. Set it to 0 for no limit. You always have to wait 2 hours between loads.",
+      "zh": "每天可以洗几次衣服。所有洗衣机共用次数，午夜重置。设为 0 则不限次数。两次洗衣之间始终需要间隔 2 小时。",
+      "text": "Nombre de lessives possibles par jour. Tous vos lave-linge partagent ce nombre, qui repart de zéro à minuit. Avec 0, il n'y a pas de limite. Il faut toujours attendre 2 heures entre deux lessives."
+    }
+  }
+}

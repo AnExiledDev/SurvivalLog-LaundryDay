@@ -27,6 +27,10 @@
     <Reference Include="$(ToolkitDll)" Private="false" />
   </ItemGroup>
 
+  <ItemGroup>
+    <EmbeddedResource Include="translations\*.json" LogicalName="LaundryDay.translations.%(Filename)%(Extension)" />
+  </ItemGroup>
+
   <!-- What the Mod Manager's Mods screen shows about this mod. -->
   <ItemGroup>
     <AssemblyMetadata Include="ModManager.Name" Value="Laundry Day&#10;洗衣日" />

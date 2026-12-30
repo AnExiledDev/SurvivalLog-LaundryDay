@@ -11,7 +11,7 @@ Without the mod, laundry takes 30 minutes and 5 Stamina and does nothing for you
 - **Works with Small Spaces**: the Slim Washing Machine from [Small Spaces](https://github.com/AnExiledDev/SurvivalLog-SmallSpaces) gives the same Morale.
 - **You set the numbers**: change how much Morale you get and how many times a day you can do laundry.
 
-The settings are explained in English and Simplified Chinese.
+The settings are explained in English and Simplified Chinese. On Mod Manager's Mods screen, they show in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting.
 
 ## Requirements
 
@@ -62,7 +62,7 @@ dotnet build src/LaundryDay -c Release -p:GameDir="C:\path\to\Survival Log" -p:T
 
 `GameDir` is the game folder and `ToolkitDll` is a built `ExiledToolkit.dll` (0.25.0 or newer). The defaults in the project file are paths on my PC, so you'll need to set both. The output DLL is at `src\LaundryDay\bin\Release\LaundryDay.dll`.
 
-The unit tests cover the Morale, the daily limit and the text on the button and don't need the game:
+The unit tests cover the Morale, the daily limit, the text on the button and the translations and don't need the game:
 
 ```
 dotnet test tests/LaundryDay.Tests

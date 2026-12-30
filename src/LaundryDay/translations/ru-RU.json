@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "language": "ru-RU",
+  "name": "Русский",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "LaundryDay.about.Name": {
+      "en": "Laundry Day",
+      "zh": "洗衣日",
+      "text": "Laundry Day"
+    },
+    "LaundryDay.about.Description": {
+      "en": "Doing laundry gives Morale, once a day. Works with the Washing Machine and the Slim Washing Machine from Small Spaces.",
+      "zh": "洗衣服可以恢复心态，每天一次。适用于洗衣机，以及 Small Spaces 模组里的窄身洗衣机。",
+      "text": "Стирка поднимает мораль раз в день. Работает со стиральной машиной и с узкой стиральной машиной из Small Spaces."
+    },
+    "LaundryDay.config.Laundry.Morale": {
+      "en": "How much Morale you get when you finish the laundry. The default is the same as cleaning gives. Set it to 0 to make laundry work like it does without the mod, with no daily limit.",
+      "zh": "洗完衣服后恢复多少心态。默认值和打扫卫生一样。设为 0 时，洗衣服和没装模组时一样，也没有每日次数限制。",
+      "text": "Сколько морали вы получаете, когда заканчиваете стирку. По умолчанию столько же, сколько за уборку. При 0 стирка работает как без мода и без дневного ограничения."
+    },
+    "LaundryDay.config.Laundry.TimesPerDay": {
+      "en": "How many times a day you can do laundry. All your washing machines share the count, and it resets at midnight. Set it to 0 for no limit. You always have to wait 2 hours between loads.",
+      "zh": "每天可以洗几次衣服。所有洗衣机共用次数，午夜重置。设为 0 则不限次数。两次洗衣之间始终需要间隔 2 小时。",
+      "text": "Сколько раз в день можно стирать. Счёт общий для всех стиральных машин и сбрасывается в полночь. При 0 ограничения нет. Между стирками всегда нужно ждать 2 часа."
+    }
+  }
+}
