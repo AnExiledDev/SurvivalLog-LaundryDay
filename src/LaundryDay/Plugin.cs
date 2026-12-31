@@ -11,7 +11,7 @@ namespace LaundryDay;
 public sealed class Plugin : BasePlugin
 {
     internal const string Guid = "com.dev.survivallog.laundryday";
-    private const string Version = "0.1.0";
+    private const string Version = "0.1.1";
     private const string ToolkitGuid = "com.dev.survivallog.exiledtoolkit";
 
     public override void Load()
